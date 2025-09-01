@@ -3,7 +3,7 @@ collaborated with backend developers to build a system to track attendance recor
 
 Because of file size limits, the full project files are available via this external link:
 
-👉 [Download Project Files (Google Drive)]([https://drive.google.com/your-file-link-here](https://drive.google.com/file/d/1Kq7F_jaDN0kTlcMYxsvyfgmmzRE2cY4F/view?usp=sharing))
+👉 [Download Project Files (Google Drive)] https://drive.google.com/your-file-link-here](https://drive.google.com/file/d/1Kq7F_jaDN0kTlcMYxsvyfgmmzRE2cY4F/view?usp=sharing
 
 ## Features
 - Student Management
